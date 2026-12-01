@@ -1,0 +1,9 @@
+Revisión independiente de Homometria_cosmologica_II_fase (1 dic 2026).
+No importa código del autor: imagen de interacción con origen global, traslación = conjugación diagonal,
+contrastada con integración directa de la ODE.
+verif.py   : (1) conjugación vs ODE directa; (2) alfa y N iguales en las 2^r palabras, con pulso simétrico y ASIMÉTRICO;
+             (3) lema |beta_p| <= sinh q; (4) cota |beta_A-beta_B| <= D_r con k en [1e-3,300].
+verif2.py  : (3b) agudeza del lema; (5) fórmula de fidelidad vs Fock truncado;
+             (6) control NO homométrico (dígito bajo {0,1,2}) con el mismo desplazamiento: mismas copias.
+verif3.py  : control: medida óptima vs solo contar partículas.
+salida_*.txt: resultados.

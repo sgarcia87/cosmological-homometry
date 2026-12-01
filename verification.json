@@ -1,0 +1,47 @@
+{
+  "original_manifest_entries": {
+    "01-construction": 8,
+    "02-resolution": 8,
+    "03-addendum": 5
+  },
+  "exact_catalog_sizes": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "direct_ode_four_profile_tests": [
+    {
+      "asym": 0.0,
+      "k": 1.2,
+      "m": 2.0,
+      "alpha_error": 2.178838596559827e-09,
+      "occupation_error": 9.98186208168994e-11
+    },
+    {
+      "asym": 0.0,
+      "k": 7.0,
+      "m": 3.0,
+      "alpha_error": 4.454780054091031e-10,
+      "occupation_error": 1.0205059236892411e-11
+    },
+    {
+      "asym": 0.6,
+      "k": 1.2,
+      "m": 2.0,
+      "alpha_error": 8.779168945198736e-10,
+      "occupation_error": 3.211948610727655e-11
+    },
+    {
+      "asym": 0.6,
+      "k": 7.0,
+      "m": 3.0,
+      "alpha_error": 5.07909148099278e-10,
+      "occupation_error": 1.4649802529929923e-11
+    }
+  ],
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scope": "quick check only; historical sweeps not rerun"
+}

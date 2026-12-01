@@ -1,0 +1,8 @@
+3b) max(|beta_p|/sinh q) - 1 = -2.579e-09
+5) fidelidad: fórmula cerrada vs Fock truncado, error máx 8.88e-16
+6) r | homom.(A vs B): mín copias en malla | control no homom.(A vs C): mín copias | ¿C homométrica a A?
+   1 |          164 |          159 | False
+   2 |         4646 |         4645 | False
+   3 |       796981 |       796983 | False
+   4 |     61419090 |     61409790 | False
+   5 |   4204290282 |   4204207566 | False

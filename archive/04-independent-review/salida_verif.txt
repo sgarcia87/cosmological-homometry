@@ -1,0 +1,9 @@
+1) conjugación vs ODE directa, r=2: 2.0216502815824988e-14
+2) alfa y N iguales en todas las palabras (pulso simétrico), r<=4: desviación máx 3.89e-15
+2) alfa y N iguales en todas las palabras (pulso asimétrico), r<=4: desviación máx 4.09e-15
+3) max |beta_p|/sinh(q) = 1.000000  (debe ser <=1)
+4) r=1: max|dbeta|=1.009e-01 (k=0.001) <= D_r=1.425e-01: True  ratio=0.708;  max(N+1)|dbeta|^2/B_r=0.467
+4) r=2: max|dbeta|=1.891e-02 (k=12.2) <= D_r=2.497e-02: True  ratio=0.757;  max(N+1)|dbeta|^2/B_r=0.550
+4) r=3: max|dbeta|=1.408e-03 (k=23.9) <= D_r=3.080e-03: True  ratio=0.457;  max(N+1)|dbeta|^2/B_r=0.206
+4) r=4: max|dbeta|=1.645e-04 (k=2.72) <= D_r=3.588e-04: True  ratio=0.458;  max(N+1)|dbeta|^2/B_r=0.209
+4) r=5: max|dbeta|=1.990e-05 (k=2.72) <= D_r=4.192e-05: True  ratio=0.475;  max(N+1)|dbeta|^2/B_r=0.225

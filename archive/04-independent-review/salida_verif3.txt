@@ -1,0 +1,5 @@
+r | control no homométrico: copias con medida óptima | copias solo contando partículas (cota Bhattacharyya)
+1 |            159 |              227
+2 |           4645 |             6005
+3 |         796983 |          1080332
+4 |       61409790 |       3504113962
