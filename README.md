@@ -1,7 +1,7 @@
 # Cosmological homometry
 
 **Exact joint ambiguity of classical boundary data and quantum occupation spectra**  
-Research working note · 2026-12-01 · v0.1 consolidated · not peer reviewed
+Research working note · 2026-12-01 · v0.1.1 corrected · not peer reviewed
 
 This repository constructs distinct smooth, spatially flat FLRW backgrounds with identical cross-slice Lorentzian time separation, vacuum Maxwell boundary evolution and mode occupation spectra of a free conformally coupled scalar field. The latter equality is exact, not merely a Born approximation. Phase-sensitive measurements can break the ambiguity.
 
@@ -19,11 +19,23 @@ For each integer r ≥ 1, choose r binary digits. At position j choose the set {
 | Complex α and all occupation distributions from vacuum | Identical |
 | Complex reflection / squeezing parameter z | Generically distinguishes the finite catalog with a calibrated phase reference |
 | Independent phase averaging of every mode | Exactly indistinguishable |
-| Common phase averaging across modes | Relative phase can distinguish; not equivalent to unknown time origin |
+| Common phase averaging across modes | Relative phase can distinguish under this specific model |
+| Unknown time origin (unbounded delay average) | Rationally independent mode frequencies lose all phase information; commensurate frequencies can retain selected coherences. See the [delay analysis](docs/NOTE.md#51-unknown-time-origin) |
 
 ## What the resource bound means
 
 For a specified pair differing in the lowest digit, the number of independent vacuum mode-pair probes required for a fixed binary error threshold is Ω((625/9)^r), at fixed mass, amplitude and conformal duration. **This is a small-displacement resolution bound, not an extra cost caused by homometry.** An independent nonhomometric control moving the same number of pulses by the same distance has almost identical optimal binary costs in the sampled grid. The homometric pair is instead exactly invisible to occupation-only measurements, regardless of sample count. The bound also covers classical adaptive frequency selection under the restrictions in the note; it does not cover arbitrary quantum channel discrimination.
+
+## Related work and scope of the contribution
+
+- C. F. Schmidt and S. Floerchinger, [Inverse Scattering & Isospectrality in (Analog) Cosmology](https://arxiv.org/abs/2611.13871), arXiv:2611.13871 (10 Nov 2026). Their Darboux construction for a massless minimally coupled field gives expansion–contraction isospectrality. Appendix A, Eq. (A6), also gives identical **complex transmission** when W₊=W₋=0, with a sign change in reflection. Equal complex transmission alone is therefore not a distinguishing novelty of this repository.
+- W. Kim, L. Covaci and F. Marsiglio, [Hidden Symmetries of Electronic Transport in a Disordered One-Dimensional Lattice](https://doi.org/10.1103/PhysRevB.73.195109), Phys. Rev. B 73, 195109 (2006); [preprint](https://arxiv.org/abs/cond-mat/0601323). The complex transmission amplitude is invariant under reversal of the impurity sequence. This is a direct precedent for our elementary reversal mechanism; our proof treats repeated blocks, including asymmetric pulses, by diagonal conjugation.
+
+The specific question still open to priority review is the recursive catalog of 2^r profiles with 3^r compact pulses and **simultaneous** equality of classical boundary data and quantum occupation spectra in our prescribed model. Neither general cosmological isospectrality nor reversal invariance nor complex transmission equality is claimed as new.
+
+## Unknown time origin
+
+A common phase average and an unknown physical delay are different nuisance models. Under ideal unbounded delay averaging, two rationally independent frequencies are fully dephased; a commensurate pair may retain information, but in higher-number sectors. With both an unknown common phase and a delay, three equally spaced frequencies can retain a second phase difference. The follow-up Claude review reports much weaker numerical discrimination for its commensurate two- and three-frequency tests; the new raw runs were not supplied here. The exact selection rules and qualifications are in the note. No universal quantitative advantage without a calibrated reference is claimed.
 
 ## Documentation and evidence
 
@@ -40,6 +52,6 @@ Python 3, NumPy, SciPy. Install the pinned environment in `requirements.txt` or 
 
 ## Research status
 
-The construction and the original resolution bound have been independently reproduced in the supplied review. The adaptive and relative-phase extensions remain pending independent audit. Classical inverse scattering, reciprocity, homometric factorization, conformal invariance and state discrimination are established methods. Priority of their specific combination here has not been established. No claim is made of a new law of physics or of realistic cosmological indistinguishability under arbitrary observations.
+The construction and the original resolution bound have been independently reproduced in the supplied review. A follow-up Claude review, relayed by the project owner on 2026-12-01, reports analytic and independent-integrator checks of the general fidelity formula, adaptive extension and common-phase result. These are AI-reviewed, not human peer-reviewed; the follow-up raw scripts/results have not yet been archived. The original independent review remains preserved. Classical inverse scattering, reciprocity, homometric factorization, conformal invariance and state discrimination are established methods. Priority of their specific combination here has not been established. No claim is made of a new law of physics or of realistic cosmological indistinguishability under arbitrary observations.
 
 Credits: Sergi Garcia Mecinas, research direction and project; ChatGPT-assisted derivations, code and consolidation; Claude-assisted independent review and control. Human expert review and publication decisions remain pending. No license selected; do not infer an open-source license from this archive.
