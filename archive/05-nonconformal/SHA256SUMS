@@ -1,0 +1,4 @@
+03489594aa78770e838b904817722fa44d87390b43c8af6f1e904c7fa2dbe7ff  ./README.md
+a2cc394abda10d282de0eb511462db5e8569988421b658d7bbc6e7f24c32b049  ./code/check_nonconformal.py
+4aaf34b85aa8af94a3ffae58275a1891aa99061574cc19f04911a5a7781d2cf3  ./results/nonconformal.json
+48d9637b55e7fa3ef7e0880c9d0b10014ca3fd78b18acdf34ff47e32fa1f7af8  ./results/nonconformal.log

@@ -2,7 +2,7 @@
 
 ## 1. Setting and definitions
 
-Use units c=1. On [0,1] × R³ let g=a(η)²(-dη²+dx²), with a smooth positive function equal to 1 near the two labeled boundary slices. We use a free real scalar field, conformal coupling ξ=1/6, mass m≥0, vacuum in the initial flat region, and no backreaction. The rescaled modes solve χ''+[k²+m²a²]χ=0. All claims refer to these prescribed backgrounds. The coordinate η, its order, and Lorentzian geometry are assumptions, not emergent results.
+Use units c=1. On [0,1] × R³ let g=a(η)²(-dη²+dx²), with a smooth positive function equal to 1 near the two labeled boundary slices. We use a free real scalar field, conformal coupling ξ=1/6, mass m≥0, vacuum in the initial flat region, and no backreaction. The rescaled modes solve χ''+[k²+m²a²]χ=0. Sections 1–7 retain the original conformally coupled probe unless stated otherwise. Section 8 extends the exact transfer identity (not the resolution bound) to other fixed curvature couplings. All claims refer to these prescribed backgrounds. The coordinate η, its order, and Lorentzian geometry are assumptions, not emergent results.
 
 Let h be a common nonnegative smooth nonzero compactly supported pulse in (-1,1), e.g. exp(1−1/(1−s²)) there and 0 elsewhere. Let ε>0, L_r=3(5^r−1)/4, d=1/(L_r+2), w=d/4. For b∈{0,1}^r let S_b={Σ_j 5^j d_j : d_j∈D_bj}, D_0={0,1,3}, D_1={0,2,3}. Define a_b²=1+ε Σ_{s∈S_b} h((η−(s+1)d)/w). Distinct base-five expansions ensure 3^r different positions per history and 2^r different sets. The margins agree and the pulses do not overlap. For symmetric h, global reflection complements all bits, so 2^(r−1) classes remain. For asymmetric h, reflection of positions is not reflection of the full profile.
 
@@ -75,3 +75,15 @@ The backgrounds are kinematic. In fact, a nontrivial spatially flat FLRW backgro
 ## 7. Direct precedents and novelty
 
 Schmidt–Floerchinger (arXiv:2611.13871, Appendix A, Eq. A6) already obtain equal complex transmission for their zero-energy-resonant Darboux partners; Kim–Covaci–Marsiglio (Phys. Rev. B 73, 195109, 2006) prove transmission-amplitude reversal invariance. Our elementary transfer lemma therefore has direct precedents. The recursive repeated-block catalog and its joint equality with the specified classical boundary observables are the limited candidate contribution, not a verified priority claim. See REFERENCES.md.
+
+## 8. Exact transfer identity for arbitrary fixed curvature coupling
+
+For the same positive scale factors let B=a²=1+ε Σ_s h((η−c_s)/w). The supports are disjoint, and a=1 near both cuts. The general free scalar mode equation is χ''+[k²+m²a²+(6ξ−1)a''/a]χ=0, where ξ is a fixed real curvature coupling. Put ω²=k²+m²>0. Within any pulse, using a=√B, one obtains
+
+U(s)=m²εh(s)+(6ξ−1)/w² [εh''(s)/(2(1+εh(s)))−ε²h'(s)²/(4(1+εh(s))²)].
+
+Thus the full frequency-squared perturbation from ω² is a sum of translates of the same real compactly supported profile U. The transfer matrices in the flat regions have the same SU(1,1) form by Wronskian conservation, even if the effective squared frequency is temporarily negative inside a pulse. Sections 2.2–2.3 apply without modification for each fixed (ξ,m,k). Hence α and |β|² are exactly identical across histories, including for massless minimally coupled scalar modes with k>0. Combining occupation-only probes with several such couplings does not break the ambiguity within the free-probe model. Phase-sensitive data can differ. The identifiability statement in section 3 was proved for the original massive conformal probe; we do not claim it for all ξ here.
+
+The usual source-free linear tensor equation μ''+(k²−a''/a)μ=0 has the same mathematical form for m=0, ξ=0. This observation is conditional on that equation being applicable and establishes no solution of the coupled Einstein–matter system, nonlinear gravitational dynamics, or physical realization without anisotropic stress. The NEC limitation in section 6 remains. The curvature term is proportional to w^{-2}, so section 4's conformal small-displacement resolution bound cannot be carried over without a new estimate.
+
+The archived addendum (archive/05-nonconformal/) records the original proof and 48 direct ODE integrations across four r=2 histories, six settings and two resolutions. Numerical errors are floating-point errors, not interval-certified bounds. Independent review of this extension and human expert review remain pending. The result is a consequence of the existing transfer lemma, not a claim of a new field equation or verified priority.

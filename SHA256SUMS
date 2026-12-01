@@ -1,5 +1,5 @@
 4cad133d4f0a6cf4bba15f1b8bbae48d6a55f20b94f75487c51a93cc6a5af59f  ./.gitignore
-e849da57ee04c48be5a81df5c2f964c83b235e3ee0b8890cf3833fa7a8ad1fcf  ./README.md
+aa8e7b652bbe3c3b676ddf99b178c98520f0b857b2c4d0529235db9074e9ea70  ./README.md
 5b0936021761351bbc13725fc5ed8044a94ced79c827f5471789164e09487871  ./archive/01-construction/README.md
 80e2e0aeecbcd2dd4b3a879580f7b22689e3ff868f8c521cc17326a747d7ad72  ./archive/01-construction/SHA256SUMS
 03b8140b8d518f87ad74ac74b8e5cd64839ceed4c5512ebaeb426e423ce9dbe1  ./archive/01-construction/geodesics.csv
@@ -31,11 +31,16 @@ b330b0a9e477a47627a2f605ff66ec8be1bba97146ad3610d1f4c8ec4133331d  ./archive/04-i
 6935748c7d23d7dc70a6e2395dec713b13e40a9edd133335cc110ad7445a153f  ./archive/04-independent-review/verif.py
 4009cd2a67a2177af25c32b51a6442f9b905b572bb6883d9422155a008f73045  ./archive/04-independent-review/verif2.py
 1d653e3320db011f94695844cc19ffc3c4109cb63634430369d9bf76d5b55e62  ./archive/04-independent-review/verif3.py
-e4802218b55fe6bec3a57845fe604e3ae866fac56a837f3fc41232a3bcd81564  ./docs/AUDIT.md
-cb7337587f5f2fa62a9135f9fb69c4aa95d70f64e03fcfcbdb19061d2549e5bb  ./docs/NOTE.md
+03489594aa78770e838b904817722fa44d87390b43c8af6f1e904c7fa2dbe7ff  ./archive/05-nonconformal/README.md
+1e509de7a0d50c8a62ebf674f42fe61d7a5bb90dd4bd126e2592caea551c11eb  ./archive/05-nonconformal/SHA256SUMS
+a2cc394abda10d282de0eb511462db5e8569988421b658d7bbc6e7f24c32b049  ./archive/05-nonconformal/code/check_nonconformal.py
+4aaf34b85aa8af94a3ffae58275a1891aa99061574cc19f04911a5a7781d2cf3  ./archive/05-nonconformal/results/nonconformal.json
+48d9637b55e7fa3ef7e0880c9d0b10014ca3fd78b18acdf34ff47e32fa1f7af8  ./archive/05-nonconformal/results/nonconformal.log
+3939a25ec8dd5aff4d43ecf03d8b9c8d567fa3984a989358c08435229af78a8f  ./docs/AUDIT.md
+19d27d89cf37f1b74296a1b2ec5e4b99fe5badb92849e825402f0f9b412d975c  ./docs/NOTE.md
 ba79fe121362ae67f02151a3629bad3d498765cb57d576a7d011f8bdd1ad683f  ./docs/REFERENCES.md
-1858ca357f964137935f795bfec53e8ea429a112a6d3a7344c451f335937beb9  ./docs/REPRODUCE.md
-953832f5c95a2dffa77e255d8d7e41964635a58bb375dea33b997ba9bd7765f4  ./docs/RESUMEN.md
+1706bdd613b0dcca3b15661cb6e83886e599a0e39d111990bf74613df8e3238d  ./docs/REPRODUCE.md
+0d3498e75eaf6fa93f933da8300869eff48b05277d09421a48ae6bcb59fbd703  ./docs/RESUMEN.md
 1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3  ./requirements.txt
 73ffec62b95c3dff460164e82f8ce9cba1bc927cd2e004d1a90a98453763984c  ./verification.json
 296143f0c6a59da6abbf7c7d69c0d2f65e27db50d7dcaf8dc97a435ca6964c25  ./verify.py
