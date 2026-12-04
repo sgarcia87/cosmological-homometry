@@ -1,6 +1,6 @@
 4cad133d4f0a6cf4bba15f1b8bbae48d6a55f20b94f75487c51a93cc6a5af59f  ./.gitignore
 acdee8f5a1692e3af60ba2ba7bd90a2f7dcad5b486c255d2f6aa09eba9b2a875  ./LICENSE.md
-89d5d4e3c4deb88c02352f98c4c305adaa3f14240502175dcf6abc138e5dd198  ./README.md
+105b4506f3d142047439a726f17309492754717a28237c2058ed81722a03a6ae  ./README.md
 5b0936021761351bbc13725fc5ed8044a94ced79c827f5471789164e09487871  ./archive/01-construction/README.md
 80e2e0aeecbcd2dd4b3a879580f7b22689e3ff868f8c521cc17326a747d7ad72  ./archive/01-construction/SHA256SUMS
 03b8140b8d518f87ad74ac74b8e5cd64839ceed4c5512ebaeb426e423ce9dbe1  ./archive/01-construction/geodesics.csv
@@ -37,6 +37,8 @@ b330b0a9e477a47627a2f605ff66ec8be1bba97146ad3610d1f4c8ec4133331d  ./archive/04-i
 a2cc394abda10d282de0eb511462db5e8569988421b658d7bbc6e7f24c32b049  ./archive/05-nonconformal/code/check_nonconformal.py
 4aaf34b85aa8af94a3ffae58275a1891aa99061574cc19f04911a5a7781d2cf3  ./archive/05-nonconformal/results/nonconformal.json
 48d9637b55e7fa3ef7e0880c9d0b10014ca3fd78b18acdf34ff47e32fa1f7af8  ./archive/05-nonconformal/results/nonconformal.log
+eb040940f8dbb3a5ef00801d3a22d3d2eea561e8ac4d96c4f34399d4c9e7d65a  ./archive/06-observer-order/README.md
+776e813390a1ad75ea6f3953e1a658d19392787565da11da6d3cd455659a8511  ./archive/06-observer-order/observability.py
 3939a25ec8dd5aff4d43ecf03d8b9c8d567fa3984a989358c08435229af78a8f  ./docs/AUDIT.md
 19d27d89cf37f1b74296a1b2ec5e4b99fe5badb92849e825402f0f9b412d975c  ./docs/NOTE.md
 ba79fe121362ae67f02151a3629bad3d498765cb57d576a7d011f8bdd1ad683f  ./docs/REFERENCES.md
