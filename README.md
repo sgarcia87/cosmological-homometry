@@ -74,3 +74,7 @@ Companion mathematical project: [modular-homometry](https://github.com/sgarcia87
 ## Observer order and stress fluctuations
 
 A separate [translation-ensemble addendum](archive/06-observer-order/README.md) reproduces a phase-only scalar-field toy and gives exact rational witnesses with equal two-point functions but different energy covariance. A sign-reversal control shows that third-order distinguishability does not imply different stress fluctuations. This is a static classical ensemble, not a covariant quantum noise-kernel calculation or a new gravitational law. The FLRW results above are unchanged.
+
+## Quadratic observability: local and coupled sources
+
+The [g2 addendum](archive/07-quadratic-observability/README.md) consolidates the corrected v3 ensemble experiment. Exact rational examples distinguish ultralocal invisibility at every order from a gradient-coupled source that first distinguishes the pair at its third central moment (sixth field order). The deterministic Wick calculation establishes the linear skewness and quadratic covariance-difference scaling in the specified matched-covariance model. A separate elementary fibre lemma characterizes the sign ambiguity of individually measured squares and edge products on a graph. These are classical source-observability results, not a covariant quantum noise-kernel calculation or a gravitational response theory. The prior FLRW and translation-ensemble results remain unchanged.
