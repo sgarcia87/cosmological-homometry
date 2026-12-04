@@ -63,6 +63,10 @@ Python 3, NumPy, SciPy. Install the pinned environment in `requirements.txt` or 
 
 The construction and the original resolution bound have been independently reproduced in the supplied review. A follow-up Claude review, relayed by the project owner on 2026-12-01, reports analytic and independent-integrator checks of the general fidelity formula, adaptive extension and common-phase result. These are AI-reviewed, not human peer-reviewed; the follow-up raw scripts/results have not yet been archived. The original independent review remains preserved. Classical inverse scattering, reciprocity, homometric factorization, conformal invariance and state discrimination are established methods. Priority of their specific combination here has not been established. No claim is made of a new law of physics or of realistic cosmological indistinguishability under arbitrary observations.
 
-Credits: Sergi Garcia Mecinas, research direction and project; ChatGPT-assisted derivations, code and consolidation; Claude-assisted independent review and control. Human expert review and publication decisions remain pending. No license selected; do not infer an open-source license from this archive.
+Credits: Sergi Garcia Mecinas, research direction and project; ChatGPT-assisted derivations, code and consolidation; Claude-assisted independent review and control. Human expert review and publication decisions remain pending. No general open-source license is granted; see the rights notice below.
 
 Companion mathematical project: [modular-homometry](https://github.com/sgarcia87/modular-homometry) studies exact modular ambiguities of binary words. Its catalogue theorem and the cosmological transfer construction are separate results; neither is claimed to imply the other.
+
+## Copyright and reuse
+
+**All rights reserved.** See [LICENSE.md](LICENSE.md) for the rights notice, third-party and legal exceptions, and the absence of a general reuse license. Academic citation is welcome; this is a public research repository, not a grant of open-source rights.
