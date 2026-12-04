@@ -70,3 +70,7 @@ Companion mathematical project: [modular-homometry](https://github.com/sgarcia87
 ## Copyright and reuse
 
 **All rights reserved.** See [LICENSE.md](LICENSE.md) for the rights notice, third-party and legal exceptions, and the absence of a general reuse license. Academic citation is welcome; this is a public research repository, not a grant of open-source rights.
+
+## Observer order and stress fluctuations
+
+A separate [translation-ensemble addendum](archive/06-observer-order/README.md) reproduces a phase-only scalar-field toy and gives exact rational witnesses with equal two-point functions but different energy covariance. A sign-reversal control shows that third-order distinguishability does not imply different stress fluctuations. This is a static classical ensemble, not a covariant quantum noise-kernel calculation or a new gravitational law. The FLRW results above are unchanged.
