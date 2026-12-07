@@ -78,3 +78,7 @@ A separate [translation-ensemble addendum](archive/06-observer-order/README.md) 
 ## Quadratic observability: local and coupled sources
 
 The [g2 addendum](archive/07-quadratic-observability/README.md) consolidates the corrected v3 ensemble experiment. Exact rational examples distinguish ultralocal invisibility at every order from a gradient-coupled source that first distinguishes the pair at its third central moment (sixth field order). The deterministic Wick calculation establishes the linear skewness and quadratic covariance-difference scaling in the specified matched-covariance model. A separate elementary fibre lemma characterizes the sign ambiguity of individually measured squares and edge products on a graph. These are classical source-observability results, not a covariant quantum noise-kernel calculation or a gravitational response theory. The prior FLRW and translation-ensemble results remain unchanged.
+
+## Phase observability experiments (7 December 2026)
+
+[Research snapshot: three/six modes, phase-sector rule and synthetic integer-lattice controls](research/phase-observability-2026-12-07/README.md). Negative results on the tiny numerical contrast are retained. The stable FLRW theorem and its scope are unchanged.

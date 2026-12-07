@@ -1,0 +1,4 @@
+255 razones coprimas; 5489 sectores; primera colisión única en u+v
+1 1 N= 2 máximo aporte al sector en q=1/10: 0.01458
+1 2 N= 3 máximo aporte al sector en q=1/10: 0.001458
+4 5 N= 9 máximo aporte al sector en q=1/10: 1.458e-09
