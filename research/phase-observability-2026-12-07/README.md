@@ -1,6 +1,6 @@
 # Phase observability research — 7 December 2026
 
-Research direction: Sergi Garcia Mecinas; AI-assisted analyses (Dot and ChatGPT).
+Research direction: Sergi Garcia Mecinas; AI-assisted analyses.
 The prior exact FLRW homometry theorem is unchanged. This branch is a research
 snapshot, not a stable release, observational cosmology or a gravitational theory.
 
